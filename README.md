@@ -25,29 +25,47 @@ Implement two types of backup:
 - Backup only modified files since the last backup (Incremental backup)
 
 ## Requirements
-
-Docker Docker Compose Git Make
+```cpp
+Docker 
+Docker Compose 
+Git 
+Make
+```
 
 ## Scripts
-
-deploy.sh analyze.sh full_backup.sh incremental_backup.sh
+```cpp
+deploy.sh
+analyze.sh
+full_backup.sh
+incremental_backup.sh
+````
 
 ## Execution Order
-
-./deploy.sh ./analyze.sh ./full_backup.sh ./incremental_backup.sh
+```cpp
+./deploy.sh
+./analyze.sh
+./full_backup.sh
+./incremental_backup.sh
+```
 
 ## Usage
-
+```cpp
 chmod +x deploy.sh analyze.sh full_backup.sh incremental_backup.sh
 
-./deploy.sh ./analyze.sh ./full_backup.sh ./incremental_backup.sh
+./deploy.sh
+./analyze.sh
+./full_backup.sh
+./incremental_backup.sh
+```
 
 ## Result
 
 After deployment, OpenCart should be accessible at:
-
+```cpp
 http://localhost
+```
 
 Backup files will be stored in:
-
+```cpp
 backup/
+```
