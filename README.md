@@ -41,6 +41,8 @@ incremental_backup.sh
 ````
 
 ## Execution Order
+> **Note:** You must run `./deploy.sh` before the other three scripts.
+
 ```cpp
 ./deploy.sh
 ./analyze.sh
